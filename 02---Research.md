@@ -1,3 +1,9 @@
+#### Key points from sources
+>Data Sharing
+Resultant images and database records are now being verified and prepared for web dissemination.  Images will be available online for research and outreach applications in 2016 via iDigBio.org, Foraminfera.eu, and the AMNH's online database.
+
+Future
+Ultimately, this project aims to broaden access to these microfossil collections for researchers, students, and the public.  Doing so will facilitate crowd-sourcing discussion to resolve long-standing taxonomic questions, resulting in greatly improving estimates of diversity change with changing climate through geologic time.
 #### Background information on the digitization of historic collections 
 Analyze the existing digitization workflow so that we can craft a CT search solution without creating a large process footprint.
 
