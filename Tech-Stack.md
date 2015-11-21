@@ -3,6 +3,8 @@
 
 * Postgres?
 * Elastisearch?
+* Schemaless
+* Structured
 
 ## Server Platform
 
@@ -16,8 +18,8 @@
 #Front End
 
 ## App Framework
-* Angular 1 or 2
-* Single page app?
+* Angular 1.X
+* Single page app
 
 ## Style Framework
 
