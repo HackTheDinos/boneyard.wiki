@@ -13,7 +13,7 @@ Field [source] (http://digimorph.org/advancedsearch.phtml)
  * Lizards, Snakes and Their Relatives
  * Alligators and Crocodiles
  * Birds
- * Dinosaurs, Pterosaurs and Their Extinct Relatives
+ * [Dinosaurs, Pterosaurs and Their Extinct Relatives](https://github.com/HackTheDinos/boneyard/wiki/03.03.09-Dinosaurs,-Pterosaurs-and-Their-Extinct-Relatives)
  * Primates
  * Bats
 * 04 Search by Museum Providing Specimens
