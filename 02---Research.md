@@ -13,3 +13,7 @@ Over 7000 slides have been curated/re-housed, 1,000+ high-resolution images have
 
 #### Creating workflows for effective data migration and imaging in an invertebrate paleontology collection
 > iDigBio - [source](https://www.idigbio.org/wiki/images/1/16/Workflows_Molineux.pdf)
+
+
+#### The Digital Morphology library is a dynamic archive of information on digital morphology and high-resolution X-ray computed tomography of biological specimens
+> Digimorph -[source](http://digimorph.org/index.phtml)
