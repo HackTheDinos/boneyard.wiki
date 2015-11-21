@@ -1,4 +1,3 @@
-# The Challenge
 ###A System to Browse and Download CT Scans of Specimens
 
 ####Background
