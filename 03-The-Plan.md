@@ -133,7 +133,7 @@ Field [source] (http://digimorph.org/advancedsearch.phtml)
  * Cutaway Horizontal Movie
  * Cutaway Sagittal Movie
 * Author
-<select name="au"><option value="210" selected="">Abbott
+ * Abbott
  * Abdul-Hafiz
  * Ahlberg
  * Albury
