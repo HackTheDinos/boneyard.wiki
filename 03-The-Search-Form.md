@@ -2,9 +2,9 @@
 Field [source] (http://digimorph.org/advancedsearch.phtml)
 
 ### Search Fields
-* Search by Common Name
-* Search by Scientific Name
-* Search by Group
+* 01 Search by Common Name
+* 02 Search by Scientific Name
+* 03 Search by Group
  * Non-vertebrates
  * Sharks, Fishes & Other Fish-like Creatures
  * Amphibians
@@ -16,7 +16,7 @@ Field [source] (http://digimorph.org/advancedsearch.phtml)
  * Dinosaurs, Pterosaurs and Their Extinct Relatives
  * Primates
  * Bats
-* Search by Museum Providing Specimens
+* 04 Search by Museum Providing Specimens
  * American Museum of Natural History
  * Badlands National Park
  * Bat Conservation International
@@ -116,7 +116,7 @@ Field [source] (http://digimorph.org/advancedsearch.phtml)
  * Yale Peabody Museum
  * Zoological Museum of Amsterdam
  * Zoologisches Museum Berlin
-* Media Type
+* 05 Media Type
  * Applet
  * Coronal Slice Movie
  * Horizontal Slice Movie
@@ -132,7 +132,7 @@ Field [source] (http://digimorph.org/advancedsearch.phtml)
  * Cutaway Coronal Movie
  * Cutaway Horizontal Movie
  * Cutaway Sagittal Movie
-* Author
+* 06 Author
  * Abbott
  * Abdul-Hafiz
  * Ahlberg
