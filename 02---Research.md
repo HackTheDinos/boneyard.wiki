@@ -8,5 +8,5 @@ Over 7000 slides have been curated/re-housed, 1,000+ high-resolution images have
 
 > The state of each collection was evaluated, followed by retrieving associated publications, determining slide and specimen presence/absence, then cataloging, conserving, and rehousing specimens. Database records were created to reflect information captured from publications, slide covers, and specimen labels. Type status was dictated by the associated publication or slide text, which in turn determined digitization priority. All holotypes and some paratypes were imaged; some were CT scanned. Printed specimen labels were generated from database records, which were electronically archived daily, alongside all new images and CT scans. Digital data were saved to external hard drives. Finally, all data entries were amalgamated and verified by AMNH staff after each summer. Future goals include additional CT scans, final data verification based on new protocols, as well as electronically sharing database records and associated images and scans via iDigBio, the Foraminifera.eu Project, and the online database of the Division of Paleontology, AMNH.
 
-### iDigBio
+### Creating workflows for effective data migration and imaging in an invertebrate paleontology collection
 [iDigBio](https://www.idigbio.org/wiki/images/1/16/Workflows_Molineux.pdf)
