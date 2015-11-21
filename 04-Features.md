@@ -8,6 +8,5 @@
  - TIFF list
  - Preview
 - STL
-
 TIFF Slider
  - Sprite sheet
