@@ -16,7 +16,7 @@
 #Front End
 
 ## App Framework
-* Angular
+* Angular 1 or 2
 * Single page app?
 
 ## Style Framework
